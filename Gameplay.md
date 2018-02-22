@@ -23,7 +23,6 @@ Rango de visión: El jugador debe ver la tile completa que tenga delante.
 * Modo observar: Para activar el modo observar el jugador utilizara la Redonda del ratón.
   * Right click: Rotara la cámara en 360º, y si deja de pulsar la camara tendría que volver a los ejes de rotación (0º,90º,180º,-270º). Por ejemplo si el ángulo de la cámara está en 98º, la cámara volverá al ángulo que está más cerca que seria 90º. Se aplica en los ejes X e Y.
 
-
 ## Movimiento del personaje: 
 
 Movimiento básico de cualquier juego en el WASD.
@@ -48,7 +47,7 @@ El personaje que esté en primera linea tiene varias formas de equiparse, poners
 
 Para usar las armas el jugador tendrá que hacer clic en la UI en el recuadro del arma, o usar el shortcut del teclado para realizar el ataque. Los controles estarán especificados más adelante. Por ejemplo el arma derecha cueste mas estamina/maná y el arma de la izquierda cueste menos estamina/maná. (“Para simular un combate real para el jugador , cuando use un ataque tanto del arma derecha como la de la izquierda, deberá esperar cierto tiempo para  lanzar otra acción y podemos hacer que tengan cierto CD dependiendo del arma”). 
 
-## Barras de aguante (stamina)y maná
+## Barras de aguante y maná
 
 Tanto aguante(stamina) cómo el maná funcionan de manera muy similar, siendo el maná el que se recupera más lentamente en primer plano, y la forma de recuperarlo inmediato es con una pócima. Y la aguante en primer plano se puede recuperar más rápido que el mana, y luego cambiando se recupera enteramente y no tiene ninguna forma de recuperarlo mediante pócimas.
 
