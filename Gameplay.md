@@ -45,7 +45,7 @@ Para el combate el jugador contará con tres personajes, siempre en posición tr
 
 El personaje que esté en primera linea tiene varias formas de equiparse, ponerse una espada en una mano o un arma defensiva (ejemplo: un escudo en una y una espada en la otra), por ejemplo un arma de dos manos (ejemplo: un arco). O llevar un arma ofensiva y otra ofensiva (ejemplo: un bastón de mago y una daga).
 
-Para usar las armas el jugador tendrá que hacer clic en la UI en el recuadro del arma, o usar el shortcut del teclado para realizar el ataque. Los controles estarán especificados más adelante. Por ejemplo el arma derecha cueste mas estamina/maná y el arma de la izquierda cueste menos estamina/maná. (“Para simular un combate real para el jugador , cuando use un ataque tanto del arma derecha como la de la izquierda, deberá esperar cierto tiempo para  lanzar otra acción y podemos hacer que tengan cierto CD dependiendo del arma”). 
+Para usar las armas el jugador tendrá que hacer clic en la UI en el recuadro del arma, o usar el shortcut del teclado para realizar el ataque. Los controles estarán especificados más adelante. Por ejemplo el arma derecha cueste más aguante/maná y el arma de la izquierda cueste menos aguante/maná. (“Para simular un combate real para el jugador , cuando use un ataque tanto del arma derecha como la de la izquierda, deberá esperar cierto tiempo para  lanzar otra acción y podemos hacer que tengan cierto CD dependiendo del arma”). 
 
 ## Barras de aguante y maná
 
@@ -78,20 +78,17 @@ Tiempo: Con un enemigo de rango muy alto “boss” 3 minutos y 30 segundos
 
 Acciones:
 * Ataque: Golpea al enemigo si se encuentra en la tile de cara al jugador. Restando tantos puntos de vida como daño tenga el arma.
-* Tecla 1 o click en UI: Golpear con el arma que tiene en la mano izquierda. Aplica un CD al utilizarla (dependiendo de la habilidad de esta).
-* Tecla 2 o click en UI: Golpear con el arma que tiene en la mano derecha. Aplica un CD al utilizarla (dependiendo de la habilidad de esta).
-
-Movimiento: 
-
-El jugador puede moverse en todo momento. Si el jugador ataca durante un desplazamiento, se reproducen ambas animaciones y viceversa (no cancelamos ninguna de las dos). La posición del jugador se actualiza una vez haya finalizado su desplazamiento.
-Modo observación: Bloqueado.
-Uso de habilidades:
-Tecla 4:  Lanzara la habilidad del aliado que esté en la derecha. 
-Tecla 3:  Lanzara la habilidad del aliado que esté en la izquierda.
-SPACE BAR:  Lanzara la habilidad  definitiva cuando este cargada. 
-Organizar composición: Cómo el jugador puede cambiar la formación de sus personajes.
-Tecla R: Cambias el que este enfrente de la línea de ataque por el que está a tu derecha.
-Tecla Tabulador: Cambias el que este enfrente de la línea de ataque por el que está a tu izquierda.
+  * Tecla 1 o click en UI: Golpear con el arma que tiene en la mano izquierda. Aplica un CD al utilizarla (dependiendo de la habilidad de esta).
+  * Tecla 2 o click en UI: Golpear con el arma que tiene en la mano derecha. Aplica un CD al utilizarla (dependiendo de la habilidad de esta).
+  * Movimiento:  El jugador puede moverse en todo momento. Si el jugador ataca durante un desplazamiento, se reproducen ambas animaciones y viceversa (no cancelamos ninguna de las dos). La posición del jugador se actualiza una vez haya finalizado su desplazamiento.
+  * Modo observación: Bloqueado.
+* Uso de habilidades:
+  * Tecla 4:  Lanzara la habilidad del aliado que esté en la derecha. 
+  * Tecla 3:  Lanzara la habilidad del aliado que esté en la izquierda.
+  * SPACE BAR:  Lanzara la habilidad  definitiva cuando este cargada. 
+* Organizar composición: Cómo el jugador puede cambiar la formación de sus personajes.
+  * Tecla R: Cambias el que este enfrente de la línea de ataque por el que está a tu derecha.
+  * Tecla Tabulador: Cambias el que este enfrente de la línea de ataque por el que está a tu izquierda.
 
 ### Esquema del teclado
 
@@ -113,8 +110,4 @@ Tecla Tabulador: Cambias el que este enfrente de la línea de ataque por el que 
 * Interactuar, disparar.
 
 
-NOTA: Todo este set para el teclado de controles debería poder pasarse para el mando, solo habría que repensar los controles tanto del  combate cómo del movimiento.
-
-
-
-
+* NOTA: Todo este set para el teclado de controles debería poder pasarse para el mando, solo habría que repensar los controles tanto del  combate cómo del movimiento.
