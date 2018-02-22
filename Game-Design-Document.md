@@ -1,7 +1,7 @@
 # Index
 
-## Game Overview
-## Gameplay
+## [Game Overview](https://github.com/Project3CITM/CulverinEngine-Project3/wiki/Game-Overview)
+## [Gameplay](https://github.com/Project3CITM/CulverinEngine-Project3/wiki/Gameplay)
 ### Movement System
 ### Combat System
 ## The Game World
